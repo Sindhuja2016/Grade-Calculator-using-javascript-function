@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grade Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1 class="title">Grade Calculator</h1>
+        <div class="subjects">
+            <div class="box">
+                <label for="">English</label>
+                <input type="text" id="s1">
+            </div>
+            <div class="box">
+                <label for="">Tamil</label>
+                <input type="text" id="s2">
+            </div>
+            <div class="box">
+                <label for="">Maths</label>
+                <input type="text" id="s3">
+            </div>
+            <div class="box">
+                <label for="">Science</label>
+                <input type="text" id="s4">
+            </div>
+            <div class="box">
+                <label for="">Social</label>
+                <input type="text" id="s5">
+            </div>
+
+        </div>
+        <button onclick="calculate()">Calculate</button>
+        <div class="results">
+            <label for="">Total</label>
+            <input type="text" id="total">
+            <label for="">Average</label>
+            <input type="text" id="average">
+            <label for="">Grade</label>
+            <span id="grade"></span>
+
+        </div>
+
+
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
